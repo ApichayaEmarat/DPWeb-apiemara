@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8fafc;
+    color: #111827;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.card-container {
+    text-align: center;
+}
+
+.card-heading {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+}
+
+.card {
+    width: 300px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+}
+
+.layout-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+}
+
+.layout-table td {
+    border: none;
+    padding: 0;
+}
+
+.avatar {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.info-cell {
+    padding: 18px 16px 14px 16px;
+}
+
+.login {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.description {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-bottom: 6px;
+}
+
+.school {
+    font-size: 0.85rem;
+    color: #374151;
+    margin-bottom: 12px;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    font-size: 1rem;
+}
+
+.socials a {
+    text-decoration: none;
+    color: #111827;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.socials a:hover {
+    transform: translateY(-2px);
+    opacity: 0.75;
+}
+
+.contact-btn {
+    display: block;
+    width: 100%;
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 16px;
+    font-size: 0.95rem;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.contact-btn:hover {
+    background-color: #27272a;
+}
