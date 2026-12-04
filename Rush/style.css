@@ -1,0 +1,102 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.home-page {
+    margin: 0;
+}
+
+/* หน้าแรกไล่เฉดสีชมพู (เนย) ผสมสีม่วง (สเนล) */
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f472b6 0%, #c084fc 50%, #7e22ce 100%);
+    padding: 40px 16px;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(17, 24, 39, 0.22);
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border: 5px solid #ffffff;
+}
+
+.resume-section {
+    scroll-margin-top: 72px;
+}
+
+/* ธีมสีชมพู (Noey) */
+.theme-pink .navbar-custom {
+    background-color: #be185d;
+}
+
+.theme-pink .hero-profile {
+    background: linear-gradient(180deg, #fdf2f8 0%, #fce7f3 100%);
+}
+
+.theme-pink .accent-text {
+    color: #db2777;
+}
+
+.theme-pink .progress-custom {
+    background-color: #ec4899;
+}
+
+.theme-pink .contact-section {
+    background-color: #831843;
+}
+
+.theme-pink .btn-accent {
+    background-color: #ec4899;
+    border-color: #ec4899;
+    color: #ffffff;
+}
+
+.theme-pink .btn-accent:hover {
+    background-color: #db2777;
+    border-color: #db2777;
+    color: #ffffff;
+}
+
+/* ธีมสีม่วง (Snail) */
+.theme-purple .navbar-custom {
+    background-color: #6b21a8;
+}
+
+.theme-purple .hero-profile {
+    background: linear-gradient(180deg, #faf5ff 0%, #f3e8ff 100%);
+}
+
+.theme-purple .accent-text {
+    color: #7e22ce;
+}
+
+.theme-purple .progress-custom {
+    background-color: #9333ea;
+}
+
+.theme-purple .contact-section {
+    background-color: #4c1d95;
+}
+
+.theme-purple .btn-accent {
+    background-color: #9333ea;
+    border-color: #9333ea;
+    color: #ffffff;
+}
+
+.theme-purple .btn-accent:hover {
+    background-color: #7e22ce;
+    border-color: #7e22ce;
+    color: #ffffff;
+}
