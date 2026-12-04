@@ -1,3 +1,4 @@
+cat << 'EOF' > Rush/ex00/choir.html
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -11,16 +12,6 @@
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
         <div class="container">
             <a class="navbar-brand fw-bold" href="index.html">ทำความรู้จักในวง Choir</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#choirNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="choirNav">
-                <ul class="navbar-nav ms-auto gap-2">
-                    <li class="nav-item"><a class="nav-link" href="#satb-intro">ภาพรวม SATB</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#part-selector">เลือกพาร์ท (1-4)</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#all-parts">รายละเอียดทั้งหมด</a></li>
-                </ul>
-            </div>
         </div>
     </nav>
 
@@ -39,68 +30,36 @@
 
         <section id="part-selector" class="py-5">
             <div class="container" style="max-width: 900px;">
-                <h2 class="h4 fw-bold mb-3">เลือกพาร์ทที่อยากรู้ข้อมูล</h2>
+                <h2 class="h4 fw-bold mb-3">เลือกแนวเสียงที่อยากรู้ข้อมูล</h2>
                 <div class="row g-3 mb-4" id="voice-tabs">
                     <div class="col-6 col-md-3">
                         <button type="button" class="btn voice-btn active w-100 py-3 fw-semibold" data-part="soprano">
-                            1. Soprano
+                            Soprano
                         </button>
                     </div>
                     <div class="col-6 col-md-3">
                         <button type="button" class="btn voice-btn w-100 py-3 fw-semibold" data-part="alto">
-                            2. Alto
+                            Alto
                         </button>
                     </div>
                     <div class="col-6 col-md-3">
                         <button type="button" class="btn voice-btn w-100 py-3 fw-semibold" data-part="tenor">
-                            3. Tenor
+                            Tenor
                         </button>
                     </div>
                     <div class="col-6 col-md-3">
                         <button type="button" class="btn voice-btn w-100 py-3 fw-semibold" data-part="bass">
-                            4. Bass
+                            Bass
                         </button>
                     </div>
                 </div>
 
                 <div id="detail-box" class="card border-0 shadow-sm rounded-4 p-4 p-md-5 bg-white">
-                    <span id="detail-badge" class="badge bg-primary align-self-start mb-2 px-3 py-2">พาร์ทที่ 1 จาก 4</span>
-                    <h3 id="detail-title" class="fw-bold mb-3">1. Soprano</h3>
+                    <span id="detail-badge" class="badge bg-primary align-self-start mb-2 px-3 py-2">1 / 4</span>
+                    <h3 id="detail-title" class="fw-bold mb-3">Soprano</h3>
                     <p id="detail-desc" class="fs-5 text-dark mb-0 lh-lg">
                         แนวเสียงสูงที่สุดในกลุ่ม SATB มักเป็นแนวเสียงที่ถ่ายทอดทำนองหลักของเพลง
                     </p>
-                </div>
-            </div>
-        </section>
-
-        <section id="all-parts" class="py-5 bg-light border-top">
-            <div class="container" style="max-width: 900px;">
-                <h2 class="h4 fw-bold mb-4">สรุปทั้ง 4 แนวเสียง (SATB)</h2>
-                <div class="row g-4">
-                    <div id="soprano" class="col-md-6 choir-anchor">
-                        <div class="card h-100 border-0 shadow-sm p-4">
-                            <h3 class="h5 fw-bold text-primary mb-2">1. Soprano</h3>
-                            <p class="mb-0 text-secondary">แนวเสียงสูงที่สุดในกลุ่ม SATB มักเป็นแนวเสียงที่ถ่ายทอดทำนองหลักของเพลง</p>
-                        </div>
-                    </div>
-                    <div id="alto" class="col-md-6 choir-anchor">
-                        <div class="card h-100 border-0 shadow-sm p-4">
-                            <h3 class="h5 fw-bold text-primary mb-2">2. Alto</h3>
-                            <p class="mb-0 text-secondary">แนวเสียงสูงในกลุ่มเสียงหญิง ทำหน้าที่เสริมเสียงประสานในช่วงเสียงกลางถึงสูง</p>
-                        </div>
-                    </div>
-                    <div id="tenor" class="col-md-6 choir-anchor">
-                        <div class="card h-100 border-0 shadow-sm p-4">
-                            <h3 class="h5 fw-bold text-primary mb-2">3. Tenor</h3>
-                            <p class="mb-0 text-secondary">แนวเสียงสูงในกลุ่มเสียงชาย ทำหน้าที่เสริมเสียงประสานในช่วงเสียงกลางถึงสูง</p>
-                        </div>
-                    </div>
-                    <div id="bass" class="col-md-6 choir-anchor">
-                        <div class="card h-100 border-0 shadow-sm p-4">
-                            <h3 class="h5 fw-bold text-primary mb-2">4. Bass</h3>
-                            <p class="mb-0 text-secondary">แนวเสียงต่ำที่สุดในกลุ่ม SATB ช่วยสร้างพื้นฐานและความหนักแน่นให้กับเสียงประสาน</p>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
@@ -110,23 +69,23 @@
     <script>
         const partsData = {
             soprano: {
-                badge: "พาร์ทที่ 1 จาก 4",
-                title: "1. Soprano",
+                badge: "1 / 4",
+                title: "Soprano",
                 desc: "แนวเสียงสูงที่สุดในกลุ่ม SATB มักเป็นแนวเสียงที่ถ่ายทอดทำนองหลักของเพลง"
             },
             alto: {
-                badge: "พาร์ทที่ 2 จาก 4",
-                title: "2. Alto",
+                badge: "2 / 4",
+                title: "Alto",
                 desc: "แนวเสียงสูงในกลุ่มเสียงหญิง ทำหน้าที่เสริมเสียงประสานในช่วงเสียงกลางถึงสูง"
             },
             tenor: {
-                badge: "พาร์ทที่ 3 จาก 4",
-                title: "3. Tenor",
+                badge: "3 / 4",
+                title: "Tenor",
                 desc: "แนวเสียงสูงในกลุ่มเสียงชาย ทำหน้าที่เสริมเสียงประสานในช่วงเสียงกลางถึงสูง"
             },
             bass: {
-                badge: "พาร์ทที่ 4 จาก 4",
-                title: "4. Bass",
+                badge: "4 / 4",
+                title: "Bass",
                 desc: "แนวเสียงต่ำที่สุดในกลุ่ม SATB ช่วยสร้างพื้นฐานและความหนักแน่นให้กับเสียงประสาน"
             }
         };
@@ -152,11 +111,7 @@
         buttons.forEach((btn) => {
             btn.addEventListener("click", () => selectPart(btn.dataset.part));
         });
-
-        const hashKey = window.location.hash.replace("#", "");
-        if (partsData[hashKey]) {
-            selectPart(hashKey);
-        }
     </script>
 </body>
 </html>
+EOF
