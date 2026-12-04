@@ -10,7 +10,6 @@ body {
     margin: 0;
 }
 
-/* หน้าแรกไล่เฉดสีชมพู (เนย) ผสมสีม่วง (สเนล) */
 .hero-section {
     position: relative;
     min-height: 100vh;
@@ -35,7 +34,6 @@ body {
     scroll-margin-top: 72px;
 }
 
-/* ธีมสีชมพู (Noey) */
 .theme-pink .navbar-custom {
     background-color: #be185d;
 }
@@ -68,7 +66,6 @@ body {
     color: #ffffff;
 }
 
-/* ธีมสีม่วง (Snail) */
 .theme-purple .navbar-custom {
     background-color: #6b21a8;
 }
